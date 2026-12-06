@@ -30,12 +30,6 @@ and information technology.
 - IntelliJ IDEA / VS Code
 - Git / GitHub / Notion
 
-### Creative Tools
-
-- Photoshop / Lightroom
-- Premiere Pro / After Effects
-- Evoto
-
 ## Projects
 
 ### YESUL
@@ -66,14 +60,3 @@ An in-game market data analysis service.
 - Exploring and developing automated detection of underpriced items
 - AI-assisted development
 
-## Other Experience
-
-- Independent Online Retail Business
-- Photography & Video Production
-- Social Media Marketing
-- International Exchange Programs in Japan (Twice)
-
-## Languages
-
-- Korean — Native
-- Japanese — JLPT N1
